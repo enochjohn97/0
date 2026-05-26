@@ -1,0 +1,4 @@
+[26-May-2026 03:42:35 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home4/ugeppfmy/public_html/coeg.edu.ng/0/admin/include/sessions.php on line 2
+[26-May-2026 03:46:39 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home4/ugeppfmy/public_html/coeg.edu.ng/0/admin/include/sessions.php on line 2
+[26-May-2026 03:51:54 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home4/ugeppfmy/public_html/coeg.edu.ng/0/admin/include/sessions.php on line 2
+[26-May-2026 04:04:41 America/Boise] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home4/ugeppfmy/public_html/coeg.edu.ng/0/admin/include/sessions.php on line 2
